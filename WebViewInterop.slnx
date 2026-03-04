@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/WebViewInterop.Core/WebViewInterop.Core.csproj" />
+    <Project Path="src/WebViewInterop.Host/WebViewInterop.Host.csproj" />
+    <Project Path="src/WebViewInterop.Ipc/WebViewInterop.Ipc.csproj" />
+    <Project Path="src/WebViewInterop.Storage/WebViewInterop.Storage.csproj" />
+    <Project Path="src/WebViewInterop.TodoApp/WebViewInterop.TodoApp.csproj" />
+  </Folder>
+</Solution>

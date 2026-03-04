@@ -1,0 +1,23 @@
+# .NET
+bin/
+obj/
+*.user
+
+# Node
+node_modules/
+dist/
+
+# IDE
+.idea/
+.vs/
+*.suo
+
+# Build output (frontend builds here)
+src/WebViewInterop.TodoApp/wwwroot/
+
+# Claude
+.claude/
+
+# OS
+Thumbs.db
+.DS_Store
