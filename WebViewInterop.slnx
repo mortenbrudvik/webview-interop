@@ -5,5 +5,6 @@
     <Project Path="src/WebViewInterop.Ipc/WebViewInterop.Ipc.csproj" />
     <Project Path="src/WebViewInterop.Storage/WebViewInterop.Storage.csproj" />
     <Project Path="src/WebViewInterop.TodoApp/WebViewInterop.TodoApp.csproj" />
+    <Project Path="src/WebViewInterop.WindowListApp/WebViewInterop.WindowListApp.csproj" />
   </Folder>
 </Solution>
